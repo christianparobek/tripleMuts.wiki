@@ -1,7 +1,8 @@
 This page will detail loci of interest that could explain the phenotypic differences in Kratie vs Anlong Veng samples.
 
 ### AS
-
+* _coronin_ mutations seen by Allison Demas/Dyann Wirth ASTMH 2017 abstract 1294. Pf3D7_12_v3:2,092,087..2,094,231(+)
+* For many other possibilities, see [Neafsey's 2017 paper](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5410087/#MOESM4). [Table 1](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5410087/#MOESM4) is a selected group of some candidates that might make sense.
 ### PPQ
 * Want to call _pfcrt_ F145I genotypes. According to PlasmoDB, coordinates are: Pf3D7_07_v3:403,222..406,317(+).
 ### ATQ (Malarone = atovaquone + proguanil)
