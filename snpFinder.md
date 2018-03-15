@@ -1,0 +1,1 @@
+For identifying SNPs, I've first got to get snpEff up and working.
