@@ -23,3 +23,4 @@ snpEff is now a module on Longleaf (`module add snpeff`). I don't think that the
 ```
 
 ### Annotating VCFs
+Building an annotating pipeline at `tripleMuts/snpFinder`. CRT is PF3D7_0709100, and we're looking for F145I, which can be found in the annotated VCFs as Phe145Ile, and at genomic position 404010.
