@@ -22,3 +22,4 @@ snpEff is now a module on Longleaf (`module add snpeff`). I don't think that the
 └── snpEffect.config
 ```
 
+### Annotating VCFs
