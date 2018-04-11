@@ -7,3 +7,4 @@ This project will explore genotypes and evolutionary history of _P. falciparum_ 
 Here is a listing of pages/topics:
 * [Genes](https://github.com/christianparobek/tripleMuts/wiki/Genes)
 * [snpFinder](https://github.com/christianparobek/tripleMuts/wiki/snpFinder)
+* [moiCounter](https://github.com/christianparobek/tripleMuts/wiki/moiCounter)
