@@ -1,0 +1,2 @@
+We want to characterize CNVs in our WGS samples. For starters, we will do this using Lumpy ([paper](https://genomebiology.biomedcentral.com/articles/10.1186/gb-2014-15-6-r84) and [GitHub](https://github.com/arq5x/lumpy-sv). I compiled Lumpy for use on Longleaf. The full version of `lumpy` is ready to use, but `lumpyexpress` is not compiled correctly (same as last time, it has tons of dependencies).
+
