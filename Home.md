@@ -8,3 +8,4 @@ Here is a listing of pages/topics:
 * [Genes](https://github.com/christianparobek/tripleMuts/wiki/Genes)
 * [snpFinder](https://github.com/christianparobek/tripleMuts/wiki/snpFinder)
 * [moiCounter](https://github.com/christianparobek/tripleMuts/wiki/moiCounter)
+* [dupFinder](https://github.com/christianparobek/tripleMuts/wiki/dupFinder)
