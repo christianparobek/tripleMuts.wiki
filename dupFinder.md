@@ -4,3 +4,10 @@ The primary problem I encountered last time was a hangup with the BAM headers. T
 
 Initially encountered issues where some `speedseq` would successfully align some files but fail on others. Determined it's not a `snakemake` or `python` version issue, but rather a memory issue. Not sure how much memory is actually required but assigning 4G through `slurm` often does not work while 30G seems to work well, so proceeding with 30G requests.
 
+```
+sbatch -t 10-0 --wrap "snakemake -s snalumper-jess.py --cluster 'sbatch -t 10-0 --mem 30G' --jobs 10"
+## -t flag is giving 10 days 0 hrs
+## --mem flag giving 30GB
+``` 
+
+
